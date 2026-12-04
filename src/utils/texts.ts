@@ -295,7 +295,7 @@ export const descriptions = {
   resetPasswordDescription:
     "Naujas slaptažodis neturi sutapti su senuoju slaptažodžiu",
   tableNotFound: "Atsiprašome nieko neradome pagal pasirinktus filtrus",
-  footerTitle: "© Lietuvos Respublikos aplinkos ministerija, 2013-2022",
+  footerTitle: `© Lietuvos Respublikos aplinkos ministerija, 2013-${new Date().getFullYear()}`,
   footerDescription:
     "Duomenys apie įmonę kaupiami ir saugomi Juridinių asmenų registre. Įmonės kodas: 188602370 | Adresas: A. Jakšto g. 4, 01105 Vilnius Telefonas: 8 706 63661 | El. paštas: info@am.lt"
 };
